@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-11-30T18:15:23.940Z",
-  "timestamp": 1796062523940,
-  "currentDay": 30,
-  "monthDays": 30,
+  "updatedAt": "2026-12-02T17:08:01.473Z",
+  "timestamp": 1796231281473,
+  "currentDay": 2,
+  "monthDays": 31,
   "globalTarget": 0.875,
   "selectedEquipForChart": "ALL",
   "nextId": 42,
