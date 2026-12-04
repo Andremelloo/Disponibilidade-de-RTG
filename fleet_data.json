@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-04T17:09:29.968Z",
-  "timestamp": 1796404169968,
+  "updatedAt": "2026-12-04T17:09:38.990Z",
+  "timestamp": 1796404178990,
   "currentDay": 4,
   "monthDays": 31,
-  "globalTarget": 0.875,
+  "globalTarget": 0.995,
   "selectedEquipForChart": "ALL",
   "nextId": 42,
   "equipmentList": [
@@ -16,7 +16,7 @@
       "downtimeReal": 15.36,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 2,
@@ -26,7 +26,7 @@
       "downtimeReal": 35.89,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 3,
@@ -36,7 +36,7 @@
       "downtimeReal": 1.71,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 4,
@@ -46,7 +46,7 @@
       "downtimeReal": 9.18,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 5,
@@ -56,7 +56,7 @@
       "downtimeReal": 4.75,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 6,
@@ -66,7 +66,7 @@
       "downtimeReal": 0.37,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 9,
@@ -76,7 +76,7 @@
       "downtimeReal": 32.19,
       "downtimePlanned": 0,
       "failures": 70,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 10,
@@ -86,7 +86,7 @@
       "downtimeReal": 13.78,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 11,
@@ -96,7 +96,7 @@
       "downtimeReal": 0.44,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 12,
@@ -106,7 +106,7 @@
       "downtimeReal": 46.59,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 13,
@@ -116,7 +116,7 @@
       "downtimeReal": 4.17,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 15,
@@ -126,7 +126,7 @@
       "downtimeReal": 36.07,
       "downtimePlanned": 0,
       "failures": 10,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 16,
@@ -136,7 +136,7 @@
       "downtimeReal": 9.17,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 17,
@@ -146,7 +146,7 @@
       "downtimeReal": 3.4,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 18,
@@ -156,7 +156,7 @@
       "downtimeReal": 1.27,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 19,
@@ -166,7 +166,7 @@
       "downtimeReal": 78.37,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 21,
@@ -176,7 +176,7 @@
       "downtimeReal": 4.86,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 22,
@@ -186,7 +186,7 @@
       "downtimeReal": 5.62,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 23,
@@ -196,7 +196,7 @@
       "downtimeReal": 13.11,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 24,
@@ -206,7 +206,7 @@
       "downtimeReal": 7.57,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 25,
@@ -216,7 +216,7 @@
       "downtimeReal": 27.51,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 26,
@@ -226,7 +226,7 @@
       "downtimeReal": 22.31,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 27,
@@ -236,7 +236,7 @@
       "downtimeReal": 20.65,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 28,
@@ -246,7 +246,7 @@
       "downtimeReal": 3.94,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 30,
@@ -256,7 +256,7 @@
       "downtimeReal": 2.46,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 31,
@@ -266,7 +266,7 @@
       "downtimeReal": 2.69,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 32,
@@ -276,7 +276,7 @@
       "downtimeReal": 0,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 33,
@@ -286,7 +286,7 @@
       "downtimeReal": 12.58,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 34,
@@ -296,7 +296,7 @@
       "downtimeReal": 3.07,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 35,
@@ -306,7 +306,7 @@
       "downtimeReal": 0,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 36,
@@ -316,7 +316,7 @@
       "downtimeReal": 8.72,
       "downtimePlanned": 0,
       "failures": 1,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 37,
@@ -326,7 +326,7 @@
       "downtimeReal": 0.44,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 38,
@@ -336,7 +336,7 @@
       "downtimeReal": 0.34,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 39,
@@ -346,7 +346,7 @@
       "downtimeReal": 2.22,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 40,
@@ -356,7 +356,7 @@
       "downtimeReal": 0.23,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     },
     {
       "id": 41,
@@ -366,7 +366,7 @@
       "downtimeReal": 20.25,
       "downtimePlanned": 0,
       "failures": 0,
-      "target": 0.875
+      "target": 0.995
     }
   ]
 }
