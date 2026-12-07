@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-07T17:09:35.738Z",
-  "timestamp": 1796663375738,
+  "updatedAt": "2026-12-07T17:09:52.806Z",
+  "timestamp": 1796663392806,
   "currentDay": 4,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -313,7 +313,7 @@
       "tag": "RTG-36",
       "family": "ZPMC",
       "customMonthHours": null,
-      "downtimeReal": 0,
+      "downtimeReal": 11.42,
       "downtimePlanned": 0,
       "failures": 1,
       "target": 0.875
@@ -323,7 +323,7 @@
       "tag": "RTG-37",
       "family": "ZPMC",
       "customMonthHours": null,
-      "downtimeReal": 0.44,
+      "downtimeReal": 0,
       "downtimePlanned": 0,
       "failures": 0,
       "target": 0.875
