@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-23T18:18:30.710Z",
-  "timestamp": 1798049910710,
+  "updatedAt": "2026-12-23T18:18:42.630Z",
+  "timestamp": 1798049922630,
   "currentDay": 21,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -103,7 +103,7 @@
       "tag": "RTG-12",
       "family": "Konecranes",
       "customMonthHours": null,
-      "downtimeReal": 57.45,
+      "downtimeReal": 59.55,
       "downtimePlanned": 0,
       "failures": 0,
       "target": 0.875
