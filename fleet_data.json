@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-28T17:29:50.462Z",
-  "timestamp": 1798478990462,
+  "updatedAt": "2026-12-28T17:29:57.456Z",
+  "timestamp": 1798478997456,
   "currentDay": 28,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -283,7 +283,7 @@
       "tag": "RTG-33",
       "family": "ZPMC",
       "customMonthHours": null,
-      "downtimeReal": 15.76,
+      "downtimeReal": 19.08,
       "downtimePlanned": 0,
       "failures": 0,
       "target": 0.875
