@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-28T17:32:29.107Z",
-  "timestamp": 1798479149107,
+  "updatedAt": "2026-12-28T17:34:48.653Z",
+  "timestamp": 1798479288653,
   "currentDay": 28,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -315,7 +315,7 @@
       "customMonthHours": null,
       "downtimeReal": 51.47,
       "downtimePlanned": 0,
-      "failures": 1,
+      "failures": 0,
       "target": 0.875
     },
     {
