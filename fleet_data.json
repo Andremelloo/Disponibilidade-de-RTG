@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-28T17:32:21.458Z",
-  "timestamp": 1798479141458,
+  "updatedAt": "2026-12-28T17:32:29.107Z",
+  "timestamp": 1798479149107,
   "currentDay": 28,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -363,7 +363,7 @@
       "tag": "RTG-41",
       "family": "ZPMC",
       "customMonthHours": null,
-      "downtimeReal": 62.6,
+      "downtimeReal": 68.91,
       "downtimePlanned": 0,
       "failures": 0,
       "target": 0.875
