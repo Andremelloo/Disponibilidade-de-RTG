@@ -1,11 +1,11 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-28T18:08:42.183Z",
-  "timestamp": 1798481322183,
+  "updatedAt": "2026-12-28T18:08:47.273Z",
+  "timestamp": 1798481327273,
   "currentDay": 28,
   "monthDays": 31,
   "globalTarget": 0.875,
-  "selectedEquipForChart": "RTG-01",
+  "selectedEquipForChart": "RTG-25",
   "nextId": 42,
   "equipmentList": [
     {
