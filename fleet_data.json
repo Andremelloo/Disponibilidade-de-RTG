@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-28T17:28:12.456Z",
-  "timestamp": 1798478892456,
+  "updatedAt": "2026-12-28T17:28:22.458Z",
+  "timestamp": 1798478902458,
   "currentDay": 28,
   "monthDays": 31,
   "globalTarget": 0.875,
@@ -193,7 +193,7 @@
       "tag": "RTG-23",
       "family": "Kalmar",
       "customMonthHours": null,
-      "downtimeReal": 80.92,
+      "downtimeReal": 85.91,
       "downtimePlanned": 0,
       "failures": 0,
       "target": 0.875
